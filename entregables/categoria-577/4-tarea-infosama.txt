@@ -11,7 +11,7 @@ Estudio de palabras clave
 Situación de partida
 - Search Console (3 meses): 3 clics, 142 impresiones, CTR 2,1%, posición media 32,9.
 - DinoRANK IA (impacto 72, esfuerzo 55): 863 palabras, PageRank 1,13, 1.057 enlaces internos con el mismo anclaje; recomienda contenido con modelos, medidas, compatibilidad y FAQ y optimizar el title.
-- Title sin la marca de la tienda ("| Mejor Precio").
+- Title sin la marca de la tienda ("| Mejor Precio") y H1 sin la palabra clave exacta ("Cortinas ventanas de tejado Dakea").
 
 Corrección de errores
 - Se eliminan datos que no figuraban en las fichas: toldo exterior Dakea (no se vende), "estor translúcido" como tercer tipo, rieles de aluminio, limpieza con paño húmedo y código "KAA M4A".
@@ -36,7 +36,8 @@ Secciones
 SEO on page
 - Meta título: Cortinas Dakea para Ventanas de Tejado | Aluminios Olmedo (57 caracteres).
 - Meta descripción: Cortinas Dakea para ventanas de techo: de resorte desde 55,46 € y de oscurecimiento total desde 94,50 €. 12 medidas, entrega en 4 días y envío gratis. (150 caracteres).
-- Palabra clave exacta en título, meta, H2, descripción corta y larga.
+- H1 (nombre de la categoría): Cortinas Dakea para ventanas de tejado. También actualizado en breadcrumb y megamenú. URL amigable sin cambios.
+- Palabra clave exacta en título, meta, H1, H2, descripción corta y larga.
 - 4 enlaces internos contextuales con title: Persianas exteriores Dakea, Cortinas Velux oscurecimiento total, Cortinas ventanas de tejado Roto (para quien tiene ventana de otra marca) y Contacto. Todos responden 200.
 - Tablas comprobadas en móvil (370 px a 390 px de ancho, sin scroll horizontal).
 
@@ -50,7 +51,7 @@ Datos estructurados
 - Texto de las FAQ idéntico al visible. Un solo bloque FAQPage en la página.
 
 Pendiente
-- Cambiar el nombre de la categoría a "Cortinas Dakea para ventanas de tejado" (H1, menú y breadcrumb siguen como "Cortinas ventanas de tejado Dakea"). No tocar la URL amigable.
+- Menú de navegación de Creative Elements: la etiqueta del enlace sigue como "Cortinas ventanas de tejado Dakea"; cambiarla a "Cortinas Dakea para ventanas de tejado" (el megamenú ya está actualizado).
 - Ficha "Cortinas oscurecimiento total ventanas de tejado Dakea": poner como categoría por defecto Cortinas ventanas de tejado Dakea (ahora cuelga de /ventanas-de-tejado-dakea/) y comprobar la redirección 301 de la URL antigua; después actualizar la URL en el schema de la categoría.
 - Fichas de las 2 cortinas: cambiar la marca de "ROTO ventanas de tejado" a Dakea.
 - Meta título de la ficha de oscurecimiento cortado ("Cortina Oscurecimiento Total Ventanas Tej | Aluminios Olmedo").
