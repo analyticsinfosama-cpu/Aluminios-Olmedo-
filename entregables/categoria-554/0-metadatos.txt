@@ -1,11 +1,11 @@
-META TÍTULO (56)
-Persianas para Ventanas de Techo Roto | Aluminios Olmedo
+META TÍTULO (53)
+Persianas Ventanas Roto para Techo | Aluminios Olmedo
 
-META DESCRIPCIÓN (148)
-Persianas exteriores para ventanas de techo Roto: manual desde 596 €, eléctrica y solar. 98% de oscuridad, series R4, R7, 43, 73 y 84. Envío gratis.
+META DESCRIPCIÓN (146)
+Persianas ventanas Roto para techo: manual desde 596 €, eléctrica y solar. Exteriores, 98% de oscuridad, series R4, R7, 43, 73 y 84. Envío gratis.
 
 META KEYWORDS: vaciar
-NOMBRE / H1: Persianas para ventanas Roto (ahora "Persianas ventanas Roto." con punto final; quitar el punto)
+NOMBRE / H1: Persianas ventanas Roto (solo quitar el punto final de "Persianas ventanas Roto.")
 URL AMIGABLE: no cambiar (554-persianas-ventanas-roto)
 
 DESCRIPCIÓN CORTA: quitar el <h1> que hay dentro del widget de texto (48281caf); ya hay H1 en el widget de título.
