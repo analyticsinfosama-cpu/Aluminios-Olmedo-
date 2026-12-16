@@ -1,0 +1,61 @@
+*Optimización SEO y GEO en página de categoría "Persianas ventanas Roto":
+
+Estudio de palabras clave
+- Fuentes: hoja de estrategia, Search Console (3 meses) y DinoRANK (keyword research, Search Console y auditoría IA).
+- Palabras clave principales: "persianas ventanas roto" (10/mes) y "persianas para ventanas roto" (10/mes).
+- Palabras clave de oportunidad: "persianas ventanas techo" (70/mes) y "persianas para ventanas de techo" (50/mes).
+- Secundarias: "persiana ventana buhardilla" y "persianas roto precios".
+- Palabras que han dejado de posicionar en la categoría (sep-oct vs nov-dic): "persianas para ventanas tejado roto" y "persianas roto precios" (antes pos. 2); "persiana ventana buhardilla" baja de 23 a 2 impresiones; "persianas para ventanas de techo" de 30 a 5; "persianas roto" de 21 a 3. Esas búsquedas pasan a las fichas de producto, sobre todo a la persiana manual.
+
+Situación de partida
+- Search Console (3 meses): 40 clics, 678 impresiones, CTR 5,9%, posición media 8,2.
+- Las fichas de producto posicionan por encima de la categoría en sus propias palabras clave.
+- DinoRANK IA: 703 palabras, contenido mejorable, sin enlaces contextuales y sin FAQ completa.
+
+Corrección de errores
+- H1 duplicado: se elimina el H1 que había dentro de la descripción corta; queda un solo H1.
+- Se quita el punto final del nombre de la categoría ("Persianas ventanas Roto.") en H1 y breadcrumb.
+- Se eliminan datos que no figuraban en las fichas: "hasta un 95% del calor", "hasta 5 °C", modelos WDT y envío "Península y Baleares 3-5 días".
+- Se corrige el envío: gratis a la España peninsular; Baleares, Canarias, Ceuta y Melilla, consultar (según la pestaña Envíos).
+- Meta keywords vaciadas.
+
+Redacción del contenido
+- Descripción corta nueva (sin H1), con la palabra clave exacta en la primera frase, tipos de persiana, series compatibles y llamada a la acción.
+- Descripción larga nueva de unas 860 palabras, con datos verificados en las 3 fichas: precios desde, accionamiento, plazos de entrega, series y medidas, incompatibilidades e instalación.
+- Comprobado que el precio cambia con la medida (manual de 596 € a 842 €); se indica "desde".
+
+Secciones
+- H2: Persianas ventanas Roto para techo: modelos, compatibilidad y precios.
+- H3: Persiana manual, eléctrica o solar: cuál elegir (tabla comparativa de 3 modelos: manejo, entrega y precio desde).
+- H3: Series y medidas compatibles (R4, R7, 43, 73 y 84; 16 medidas; no compatibles DA35-ST y R35-ST).
+- H3: Cómo saber qué persiana necesita tu ventana (placa de identificación).
+- H3: Instalación de la persiana exterior (teja 15 cm, pizarra sin separación).
+- H3: Persiana, cortina o toldo.
+- H3: Por qué comprar tu persiana Roto aquí + caja de contacto.
+- H3: Preguntas frecuentes (6 preguntas).
+
+SEO on page
+- Meta título: Persianas Ventanas Roto para Techo | Aluminios Olmedo (53 caracteres).
+- Meta descripción: Persianas ventanas Roto para techo: manual desde 596 €, eléctrica y solar. Exteriores, 98% de oscuridad, series R4, R7, 43, 73 y 84. Envío gratis. (146 caracteres).
+- H1: Persianas ventanas Roto. URL amigable sin cambios.
+- Palabra clave exacta en título, meta, H1, H2, descripción corta y larga.
+- 4 enlaces internos contextuales con title: Persianas Velux (para quien llega con ventana Velux; la ficha manual Roto recibe búsquedas de "persiana velux manual"), Toldos para ventanas de tejado Roto, Cortinas para ventanas de tejado Roto y Contacto. Todos responden 200.
+- Tabla comprobada en móvil (370 px a 390 px de ancho, sin scroll horizontal).
+
+GEO / IA
+- Respuestas directas y autocontenidas: qué persiana necesita cada ventana, precio, si la solar necesita instalación eléctrica, apertura con la persiana bajada, plazos y compatibilidad con toldo.
+- Datos concretos y verificables (precios, series, medidas, plazos, garantía de 2 años) para que los buscadores con IA puedan citarlos.
+- Tabla comparativa para extracción directa.
+
+Datos estructurados
+- Se sustituye el FAQPage antiguo por un bloque @graph con CollectionPage (con ItemList de las 3 persianas y marca Roto) + FAQPage con 6 preguntas.
+- Texto de las FAQ idéntico al visible. Un solo bloque FAQPage en la página.
+
+Pendiente
+- Menú de navegación: la etiqueta del enlace sigue mostrando "Persianas ventanas Roto." con punto; editar el elemento del menú en Creative Elements.
+- Renombrar las 3 fichas sin espacios raros, p. ej. "Persiana manual para ventanas de tejado Roto (series R4, R7, 43, 73 y 84)".
+- Meta títulos de las fichas cortados ("…Tejado Roto R4/R | Aluminios Olmedo").
+- Añadir en las 3 fichas un enlace a la categoría con el anclaje "persianas ventanas Roto".
+- Unificar el envío en las fichas (texto corto "península y Mallorca" vs pestaña Envíos "Baleares, consultar").
+- Artículo de blog "Cómo elegir persiana para ventana de techo" enlazando a esta categoría y a Persianas Velux.
+- Medir en Search Console el 15/01/2027 y el 15/02/2027.
