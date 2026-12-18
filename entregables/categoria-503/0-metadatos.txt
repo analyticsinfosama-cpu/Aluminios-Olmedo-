@@ -1,0 +1,13 @@
+META TÍTULO (54)
+Ventanas de Tejado y Techo: Precios | Aluminios Olmedo
+
+META DESCRIPCIÓN (153)
+Ventanas de tejado VELUX, Roto y Dakea: giratorias, proyectantes, eléctricas y luceras desde 195,37 €. 10 años de garantía y envío gratis a la península.
+
+META KEYWORDS: vaciar
+NOMBRE / H1: Ventanas de tejado (ahora "VENTANAS DE TEJADO" en mayúsculas)
+URL AMIGABLE: no cambiar (503-ventanas-de-tejado-)
+
+DESCRIPCIÓN CORTA: sustituir el texto de la descripción de la categoría (widget listing-description eff9300).
+DESCRIPCIÓN LARGA: sustituir el contenido del widget e390be8.
+FAQ ANTIGUA: sustituir el contenido del widget HTML ece07a9 (FAQPage) por el nuevo schema.
