@@ -1,0 +1,63 @@
+*Optimización SEO y GEO en página de categoría "Ventanas de tejado Roto":
+
+Estudio de palabras clave
+- Fuentes: Search Console (3 meses), DinoRANK (keyword research, Search Console y auditoría IA) y herramienta de palabras clave por URL.
+- Palabra clave principal: "ventanas de tejado roto" (30/mes, dificultad 10).
+- Secundarias: "ventanas roto" (380/mes, dificultad 8), "ventanas tejado roto" y "roto ventanas tejado" (70/mes cada una) y "ventanas de tejado roto precios".
+- Oportunidad: "ventanas de techo baratas" (190/mes, dificultad 22), trabajada en un H3 con comparativa de precios reales.
+- Descartada: "ventanales rotos" (380/mes), con otra intención de búsqueda (cristales rotos).
+- Intención "ventanas roto servicio técnico" cubierta con una FAQ de recambios y enlace a Accesorios Roto, sin prometer servicio técnico.
+- Canibalización: para "ventanas roto" Google muestra antes las fichas R45 y R48S (pos. 6-10) que la categoría (pos. 22-27).
+
+Situación de partida
+- Search Console (3 meses): 20 clics, 1.507 impresiones, CTR 1,33%, posición media 15,3. La posición empeora (de 9-12 a 15-20). Móvil pos. 9,8 frente a ordenador 23,6.
+- DinoRANK IA (impacto 72, esfuerzo 65): 1.174 palabras, PageRank 1,13 y 1.351 enlaces internos; recomienda tabla de modelos y precios, comparativas, medidas, pendientes, FAQ y CollectionPage/ItemList. Se descartan sus ejemplos de modelos que no se venden (Gable, Flat Roof, M36).
+- H1 en mayúsculas ("VENTANAS DE TEJADO ROTO") y textos con datos que no figuraban en las fichas.
+
+Corrección de errores
+- Se eliminan datos no verificados en las fichas: "distribuidores oficiales", "soporte técnico de fábrica", "premontaje de fábrica", "bloque WD", "PVC virgen multicámara", "eje de rotación elevado", "madera maciza" y "toldillos".
+- Meta keywords vaciadas.
+- Se sustituye la FAQ antigua (FAQPage) por el nuevo bloque de datos estructurados. Un solo FAQPage en la página.
+
+Redacción del contenido
+- Descripción corta nueva con la palabra clave exacta en la primera frase, tipos de apertura, materiales, precio desde, garantía, plazo, envío y llamada a la acción.
+- Descripción larga nueva de unas 1.250 palabras con datos verificados en las fichas: apertura, material, valor Uw (1,4-1,5), medidas (códigos Roto 5/7 = 54 x 78 cm, 16 medidas R45/R48S, 12 R75), pendiente admisible, tapajuntas, modelo eléctrico, plazos de entrega y 10 años de garantía.
+- Precios comprobados en la tienda en la medida más pequeña: lucera UNV 195,37 €, lucera PIZ 197,04 €, lucera UNV ST 238,97 €, R45 315,17 €, R48S 373,32 €, R75 433,35 €, R45 PVC 444,18 €, R75 PVC 502,76 €, R35-ST 512,14 € y R45 Rototronic 1.008,29 €. Tapajuntas en R45 54 x 78: plano +76,92 €, ondulado +80,67 €.
+- Plazos: 4 días laborables (R45, R45 PVC, R75, R75 PVC, R35-ST y luceras), 1-2 semanas (R48S) y 3-4 semanas (R45 Rototronic).
+
+Secciones
+- H2: Ventanas de tejado Roto: modelos, medidas y precios.
+- H3: Modelos de ventanas Roto y precios (tabla de 10 modelos con apertura, material y precio).
+- H3: Pivotante, proyectante o de apertura lateral.
+- H3: Madera o PVC (con valores Uw).
+- H3: Medidas de las ventanas Roto.
+- H3: Pendiente del tejado y tapajuntas.
+- H3: Ventanas de techo baratas con marca (Roto frente a Dakea y VELUX).
+- H3: Ventana Roto eléctrica R45 Rototronic.
+- H3: Persianas, cortinas y accesorios para tu ventana Roto.
+- H3: Plazos de entrega y garantía + caja de contacto.
+- H3: Preguntas frecuentes sobre ventanas de tejado Roto (6 preguntas).
+
+SEO on page
+- Meta título: Ventanas de Tejado Roto: Precios | Aluminios Olmedo (51 caracteres).
+- Meta descripción: Ventanas de tejado Roto pivotantes, proyectantes, eléctricas y luceras desde 195,37 €. Ventanas Roto de madera o PVC, 10 años de garantía y envío gratis. (153 caracteres).
+- H1 (nombre de la categoría): Ventanas de tejado Roto. También actualizado en el breadcrumb. URL amigable sin cambios.
+- Palabra clave exacta en título, meta, H1, H2, descripción corta y larga.
+- 4 enlaces internos contextuales con title: Ventanas de tejado Roto pivotantes, Ventanas de tejado Roto proyectantes, Persianas ventanas Roto y Accesorios Roto. Todos responden 200.
+- Tabla comprobada en móvil (370 px a 390 px de ancho, sin scroll horizontal).
+
+GEO / IA
+- Respuestas directas y autocontenidas: precio, diferencia R45 y R75, madera o PVC, tapajuntas, accesorios y recambios, plazo y garantía.
+- Tabla con modelo, apertura, material y precio para que los buscadores con IA puedan citar datos concretos (p. ej. "precio ventana Roto").
+- Datos concretos y verificables (pendientes de 15º a 85º según modelo, Uw 1,4-1,5, 16/12 medidas, 4 días a 4 semanas, 10 años).
+
+Datos estructurados
+- Bloque @graph con CollectionPage (about: marca Roto, con ItemList de los 10 modelos) + FAQPage con 6 preguntas.
+- Texto de las FAQ idéntico al visible. Comprobado en la página publicada.
+
+Pendiente
+- Fichas Roto R45 y R48S: enlazar a esta categoría con el anclaje "ventanas de tejado Roto" para que Google deje de preferir las fichas.
+- Menú de Creative Elements: la etiqueta sigue en mayúsculas ("VENTANAS DE TEJADO ROTO"); cambiar a "Ventanas de Tejado Roto" como en Ventanas de tejado.
+- Ficha Roto R75 de madera: no indica la pendiente admisible; completarla.
+- Ventanas de tejado: corregir los plazos de entrega (R48S 1-2 semanas, Roto eléctrica 3-4 semanas) en la viñeta, la FAQ y el schema.
+- Medir en Search Console el 18/01/2027 y el 18/02/2027.
