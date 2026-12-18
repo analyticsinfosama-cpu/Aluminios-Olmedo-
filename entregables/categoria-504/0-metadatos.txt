@@ -1,0 +1,13 @@
+META TÍTULO (51)
+Ventanas de Tejado Roto: Precios | Aluminios Olmedo
+
+META DESCRIPCIÓN (153)
+Ventanas de tejado Roto pivotantes, proyectantes, eléctricas y luceras desde 195,37 €. Ventanas Roto de madera o PVC, 10 años de garantía y envío gratis.
+
+META KEYWORDS: vaciar
+NOMBRE / H1: Ventanas de tejado Roto (ahora "VENTANAS DE TEJADO ROTO" en mayúsculas)
+URL AMIGABLE: no cambiar (504-ventanas-de-tejado-roto)
+
+DESCRIPCIÓN CORTA: sustituir el contenido del widget de texto 17068b35 (está dentro de la descripción de la categoría, eff9300).
+DESCRIPCIÓN LARGA: sustituir el contenido del widget e390be8.
+FAQ ANTIGUA: sustituir el contenido del widget HTML 42d2274 (FAQPage) por el nuevo schema.
