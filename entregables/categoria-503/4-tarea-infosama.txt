@@ -1,0 +1,61 @@
+*Optimización SEO y GEO en página de categoría "Ventanas de tejado":
+
+Estudio de palabras clave
+- Fuentes: Search Console (3 meses), DinoRANK (keyword research, Search Console y auditoría IA) y herramienta de palabras clave por URL.
+- Palabra clave principal: "ventanas de tejado" (390/mes), posición 23.
+- Secundarias: "ventana techo / ventanas de techo" (880/mes, pos. 22), "ventanas en tejados / ventanas tejados" (590/mes, pos. 20), "ventanas para tejado" (320/mes, pos. 21), "ventanas de buhardilla / para buhardilla" (140 y 110/mes, pos. 26-29) y "ventanas de techo automáticas" (110/mes, pos. 19).
+- Informativa: "tipos de ventanas para tejados" (70-170/mes, pos. 34-37), trabajada en un H3 con tabla.
+- No se trabajan aquí: "ventanas velux" y "ventanas de tejado velux" (Ventanas VELUX de tejado), "ventanas de tejado roto" (Ventanas de tejado Roto), Dakea y luceras; la categoría enlaza a cada una.
+- Canibalización: para "ventanas de tejado" Google muestra antes la ficha de la lucera Roto UNV (pos. 6) que la categoría (pos. 25).
+
+Situación de partida
+- Search Console (3 meses): 29 clics, 2.880 impresiones, CTR 1,01%, posición media 19,5. Las impresiones suben (de unas 25 a unas 45 al día) pero la posición empeora (de 16-18 en sep-oct a 20-22 en nov-dic).
+- DinoRANK (sep-oct frente a nov-dic): "ventanas de techo" baja de 14,6 a 26,8 y "ventanas en tejados" de 17,8 a 27,9.
+- DinoRANK IA (impacto 75, esfuerzo 65, proyecto estratégico): PageRank 1,13 y 374 enlaces entrantes; recomienda cubrir tipos, cómo elegir, comparativa de marcas, precios, medidas e instalación, FAQ y CollectionPage/ItemList.
+- Title sin "techo", H1 en mayúsculas ("VENTANAS DE TEJADO") y meta que anunciaba modelos "solares" (en tejado inclinado no hay ventana solar a la venta).
+
+Corrección de errores
+- Se eliminan datos que no figuraban en las fichas: "distribuidores oficiales", "hasta un 30% más de iluminación", "garantías de hasta 20 años" en Dakea (la ficha dice 10 años) y "ROTO destaca por sistemas proyectantes con ejes elevados".
+- Se quita "solares" de la meta descripción.
+- Meta keywords vaciadas.
+
+Redacción del contenido
+- Descripción corta nueva con la palabra clave exacta en la primera frase, las 3 marcas, tipos de apertura, materiales, precio desde, garantía, envío y llamada a la acción.
+- Descripción larga nueva de unas 1.140 palabras con datos verificados en las fichas: apertura, material, valor Uw, medidas, pendiente admisible, tapajuntas, modelos eléctricos, plazos de entrega (4 días Roto y Dakea, 6 VELUX manual, unos 12 VELUX eléctrica) y 10 años de garantía.
+- Precios comprobados en la tienda en la medida más pequeña: lucera Roto UNV 195,37 €, Roto R45 315,17 €, Dakea Better 361,37 € (con tapajuntas plano), VELUX GGL 2070 378,00 € (con descuento), Roto R75 433,35 €, Roto R45 PVC 444,18 €, Dakea Better PVC 458,14 €, VELUX GGU 0070 497,26 €, VELUX GPL 2070 658,05 €, Roto R45 Rototronic 1.008,29 € y VELUX GPU 007021 1.456,65 €.
+
+Secciones
+- H2: Ventanas de tejado: tipos, medidas y precios para tu techo.
+- H3: Tipos de ventanas para tejados según su apertura (tabla: giratoria, proyectante, lucera y eléctrica con precio desde).
+- H3: Precios de las ventanas de tejado por modelo (tabla de 9 modelos con material, apertura y precio).
+- H3: Madera o PVC: qué material elegir (con valores Uw).
+- H3: Medidas de las ventanas de tejado (medidas y códigos de cada marca).
+- H3: Pendiente del tejado y tapajuntas.
+- H3: Ventanas de techo automáticas.
+- H3: Por qué comprar tus ventanas de tejado aquí + caja de contacto.
+- H3: Preguntas frecuentes (6 preguntas).
+
+SEO on page
+- Meta título: Ventanas de Tejado y Techo: Precios | Aluminios Olmedo (54 caracteres).
+- Meta descripción: Ventanas de tejado VELUX, Roto y Dakea: giratorias, proyectantes, eléctricas y luceras desde 195,37 €. 10 años de garantía y envío gratis a la península. (153 caracteres).
+- H1 (nombre de la categoría): Ventanas de tejado. También actualizado en el breadcrumb. URL amigable sin cambios.
+- Palabra clave exacta en título, meta, H1, H2, descripción corta y larga.
+- 4 enlaces internos contextuales con title: Ventanas VELUX de tejado, Ventanas de tejado Roto, Ventanas de tejado Dakea y Luceras Roto. Todos responden 200.
+- Tablas comprobadas en móvil (370 px a 390 px de ancho, sin scroll horizontal).
+
+GEO / IA
+- Respuestas directas y autocontenidas: giratoria o proyectante, precio, pendiente necesaria, tapajuntas, ventana para baño o cocina, plazo y garantía.
+- Tablas con tipo, modelo, material y precio para que los buscadores con IA puedan citar datos concretos (p. ej. "precio ventana de tejado").
+- Datos concretos y verificables (pendientes de 10º a 90º según modelo, Uw 1,3-1,5, 20/16/12 medidas, 4-12 días, 10 años).
+
+Datos estructurados
+- Se sustituye el FAQPage antiguo por un bloque @graph con CollectionPage (con ItemList de las categorías VELUX, Roto, Dakea y luceras y las 3 marcas) + FAQPage con 6 preguntas.
+- Texto de las FAQ idéntico al visible. Un solo bloque FAQPage en la página.
+
+Pendiente
+- Ficha de la lucera Roto UNV: enlazar a esta categoría con el anclaje "ventanas de tejado" para que Google deje de preferir la ficha.
+- Portada: enlace a esta categoría con el anclaje "ventanas de tejado".
+- Plantilla (programador): los nombres de producto del listado salen como H2 (81) y las etiquetas de los filtros como H6 (23); pasarlos a texto o a un nivel inferior.
+- 80 productos en una sola página: ver T-00858 (filtros y paginación).
+- Precios VELUX con descuento activo: revisar la tabla si cambia la promoción.
+- Medir en Search Console el 18/01/2027 y el 18/02/2027.
