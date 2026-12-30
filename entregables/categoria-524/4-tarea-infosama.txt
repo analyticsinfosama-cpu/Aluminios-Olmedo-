@@ -1,0 +1,61 @@
+*Optimización SEO y GEO en página de categoría "Accesorios VELUX":
+
+Estudio de palabras clave
+- Fuentes: Search Console (30/11-30/12), Estrategia SEO 2026, DinoRANK (keyword research y auditoría IA).
+- Palabra clave principal: "accesorios VELUX" / "velux accesorios" (70 + 70/mes; 60/mes y dificultad 21 en la estrategia), pos. 12,1-14,1.
+- Secundarias: "accesorios ventanas velux" / "accesorios para ventanas velux" (40 + 10/mes, pos. 14,3) y "accesorios velux baratos" (70/mes, pos. 10,7).
+- Nuevas: "velux active", "velux active with netatmo" y "kit velux active" (40 + 50 + 10/mes) para el kit KIX 300.
+- "repuestos para ventanas velux", "varilla velux", "varilla persiana velux" y "despiece ventana velux" (pos. 21-26): no se venden; se tratan con un párrafo y una FAQ que invitan a consultar con foto de la placa, sin prometer stock.
+
+Situación de partida
+- Search Console (30/11-30/12): 4 clics, 365 impresiones, CTR 1,1%, posición media 17,6. El 95% de las impresiones viene de fragmentos de producto.
+- La categoría solo tiene 3 productos: kit VELUX ACTIVE KIX 300, unidad de control KUX 110 y placa de montaje ZOZ 213.
+- El title ("Varillas, Motores y Mantenimiento"), la meta y todo el contenido hablaban de productos que no se venden en la tienda (comprobado con el buscador).
+- DinoRANK IA (proyecto estratégico: impacto 75, esfuerzo 55): 836 palabras, PageRank 1,13 y 1.057 enlaces internos con el anclaje "Accesorios VELUX". Recomienda ampliar el contenido, trabajar "accesorios velux baratos", añadir FAQPage y reforzar enlaces. Se descartan sus ejemplos de varillas, motores, filtros, espumas y cercos (no están en esta categoría) y el schema Product en una categoría.
+
+Corrección de errores
+- Se eliminan productos que no se venden: kit de mantenimiento ZOZ 012, grasas y barnices, varilla ZCT 200K, adaptador ZOZ 085, motores KSX y KMG, mandos KLI, sensores de lluvia, pasarelas y Apple HomeKit. También "homologado por el fabricante".
+- Corregida la errata del correo de contacto (aluminiocampinteria → aluminiocarpinteria).
+- Title y meta descripción ajustados a los productos reales.
+- Meta keywords vacías.
+- Se sustituye la FAQ antigua (FAQPage) por el nuevo bloque de datos estructurados. Un solo FAQPage en la página.
+
+Redacción del contenido
+- Descripción corta nueva con la palabra clave principal, los 3 accesorios con su precio y el envío.
+- Descripción larga nueva de unas 990 palabras con datos verificados en las 3 fichas.
+- Precios comprobados en la tienda: kit VELUX ACTIVE KIX 300 234,50 €, unidad de control KUX 110 139,09 € y placa ZOZ 213 58,00 €.
+- Plazos según ficha: KIX 300 y KUX 110 en 5 días laborables; ZOZ 213 en unos 12 días laborables. Envío gratis a la España peninsular.
+
+Secciones
+- H2: Accesorios VELUX para domotizar y ampliar tu ventana de tejado.
+- H3: Accesorios VELUX disponibles y precios (tabla con uso, compatibilidad y precio).
+- H3: Qué accesorio VELUX necesitas (guía por situación).
+- H3: VELUX ACTIVE with NETATMO (KIX 300): control inteligente del clima.
+- H3: Unidad de control KUX 110 para ventanas manuales.
+- H3: Placa de montaje ZOZ 213 para persiana solar SSL.
+- H3: Repuestos para ventanas VELUX: varillas, kits y recambios + caja de contacto.
+- H3: Preguntas frecuentes sobre accesorios VELUX (7 preguntas).
+
+SEO on page
+- Meta título: Accesorios VELUX para Ventanas de Tejado | Aluminios Olmedo (59 caracteres).
+- Meta descripción (sin precios, para que no se quede desactualizada): Accesorios VELUX para tu ventana de tejado: kit VELUX ACTIVE KIX 300, unidad de control KUX 110 y placa ZOZ 213 para persiana solar. Envío gratis. (146 caracteres).
+- H1 sin cambios (Accesorios VELUX). URL amigable sin cambios.
+- Palabra clave principal en título, meta, H1, H2, descripción corta y larga.
+- 3 enlaces internos contextuales con title: Cortinas VELUX, Persianas VELUX y Ventanas de tejado VELUX. Todos responden 200.
+- Tabla comprobada en móvil (390 px de ancho).
+
+GEO / IA
+- Respuestas directas y autocontenidas: qué accesorios hay, qué incluye VELUX ACTIVE, con qué ventanas funciona, para qué sirve la KUX 110, cuándo hace falta la ZOZ 213, si hay repuestos y plazo de entrega.
+- Guía "qué accesorio necesitas" por situación y tabla con uso, compatibilidad y precio para que los buscadores con IA puedan citar datos concretos.
+- Datos verificables: VELUX INTEGRA, sensor de temperatura, humedad y CO₂, iOS 9.0 y Android 5.0, motor KMG 100/100K, ventanas solares anteriores a 2013 y tamaño M o superior.
+
+Datos estructurados
+- Bloque @graph con CollectionPage (about: marca VELUX, con ItemList de los 3 productos) + FAQPage con 7 preguntas.
+- Texto de las FAQ idéntico al visible. Comprobado en la página publicada.
+
+Pendiente
+- Catálogo: la demanda principal (repuestos, varillas y kits de mantenimiento) no tiene producto. Si el cliente puede venderlos, crear las fichas y actualizar el contenido.
+- Fichas KIX 300 y KUX 110: su categoría por defecto es Ventanas de tejado VELUX; valorar ponerles Accesorios VELUX.
+- Plantilla de categoría (Creative Elements, widget de título 2a3160e): en móvil el H1 sale a 60 px en mayúsculas y "ACCESORIOS" ocupa 399 px en un hueco de 330, con scroll horizontal. Bajar el tamaño del título en móvil a unos 36-40 px.
+- Diversificar anclajes desde Ventanas de tejado VELUX, Persianas VELUX y Cortinas VELUX con "accesorios para ventanas VELUX" o "VELUX ACTIVE".
+- Medir en Search Console el 30/01/2027 y el 28/02/2027.
