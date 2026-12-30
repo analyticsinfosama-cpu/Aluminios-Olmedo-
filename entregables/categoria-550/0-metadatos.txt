@@ -1,0 +1,13 @@
+META TÍTULO (65)
+Ventanas Proyectantes VELUX: Precios y Medidas | Aluminios Olmedo
+
+META DESCRIPCIÓN (152) (sin precios)
+Ventanas proyectantes VELUX con apertura a 45º, manuales o eléctricas, en madera, blanco o poliuretano. Para tejados de 15º a 55º y 10 años de garantía.
+
+META KEYWORDS: vaciar
+NOMBRE / H1: Ventanas proyectantes VELUX (ahora "Ventanas VELUX proyectantes")
+URL AMIGABLE: no cambiar (550-ventanas-velux-proyectantes)
+
+DESCRIPCIÓN CORTA: sustituir el contenido del widget de texto 7999a2b1 (dentro de la descripción de la categoría, eff9300).
+DESCRIPCIÓN LARGA: sustituir el contenido del widget e390be8.
+FAQ ANTIGUA: sustituir el contenido del widget HTML 7ffc13b (FAQPage) por el nuevo schema.
