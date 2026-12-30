@@ -39,7 +39,7 @@ Secciones
 
 SEO on page
 - Meta título: Accesorios y Recambios Ventanas Roto | Aluminios Olmedo (55 caracteres).
-- Meta descripción (sin precios, para que no se quede desactualizada): Recambios ventanas Roto: motores eléctricos de 230 V, barra de apertura y seguro para niños con llave. Entrega en 5 días laborables y portes gratis. (148 caracteres).
+- Meta descripción (sin precios, para que no se quede desactualizada; comprobada en la página publicada): Recambios ventanas Roto: motores eléctricos de 230 V, barra de apertura y seguro para niños con llave. Entrega en 5 días laborables y portes gratis. (148 caracteres).
 - H1 (nombre de la categoría): Accesorios y recambios ventanas Roto. También actualizado en el breadcrumb. URL amigable sin cambios.
 - Palabra clave principal en título, meta, H1, H2, descripción corta y larga.
 - 3 enlaces internos contextuales con title: Persianas ventanas Roto, Cortinas para ventanas Roto y Ventanas de tejado Roto. Todos responden 200.
@@ -55,7 +55,6 @@ Datos estructurados
 - Texto de las FAQ idéntico al visible. Comprobado en la página publicada.
 
 Pendiente
-- Meta descripción: la publicada aún lleva el precio ("desde 190,73 €"); cambiarla por la versión sin precio.
 - Plantilla de categoría (Creative Elements, widget de título 2a3160e): en móvil el H1 sale a 60 px en mayúsculas y "ACCESORIOS" no cabe (399 px en un hueco de 330), lo que provoca scroll horizontal. Ya pasaba con el nombre anterior. Bajar el tamaño del título en móvil a unos 36-40 px.
 - Diversificar anclajes: enlazar desde Persianas ventanas Roto y Cortinas para ventanas Roto con "recambios para ventanas Roto".
 - Fichas de los motores profesional y con mando a distancia: indicar las series compatibles, como ya hace la del motor con interruptor.
