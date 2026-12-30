@@ -1,0 +1,13 @@
+META TÍTULO (60)
+Cortinas para Ventanas Roto y Buhardillas | Aluminios Olmedo
+
+META DESCRIPCIÓN (155) (sin precios)
+Cortinas para ventanas Roto de oscurecimiento total o translúcidas para buhardillas. Series R4, R7, 43 y 73, 16 medidas, envío gratis y 2 años de garantía.
+
+META KEYWORDS: vaciar si tienen contenido
+NOMBRE / H1: cambiar "Cortinas ventanas de tejado Roto" por "Cortinas para ventanas Roto" (cambia también la miga de pan; revisar la etiqueta del menú de Creative Elements, que es manual)
+URL AMIGABLE: no cambiar (553-cortinas-ventanas-de-tejado-roto)
+
+DESCRIPCIÓN CORTA: sustituir el contenido del widget de texto 80d7a85 (dentro de la descripción de la categoría, eff9300).
+DESCRIPCIÓN LARGA: sustituir el contenido del widget e390be8.
+FAQ ANTIGUA: sustituir el contenido del widget HTML 706b8f2 (FAQPage) por el nuevo schema.
