@@ -1,0 +1,57 @@
+*Optimización SEO y GEO en página de categoría "Cortinas para ventanas Roto":
+
+Estudio de palabras clave
+- Revisión de las consultas de Search Console de los últimos 30 días, de la Estrategia SEO 2026 y del keyword research de DinoRANK.
+- Palabra clave principal: cortinas para ventanas Roto.
+- Secundarias: cortinas para buhardillas, cortinas para ventanas roto buhardilla, cortinas para ventanas de techo Roto y cortinas para techos inclinados (nueva, 110 búsquedas/mes).
+- Descartadas por ser ruido sin relación con la marca: cortinas rotas, cortinas de cristal rota, cortinas blanco roto.
+
+Situación de partida
+- 10 clics, 309 impresiones, CTR del 3,2% y posición media 10,8 en los últimos 30 días.
+- "Cortinas para buhardillas" acumulaba la mayoría de las impresiones (75), pero en la posición 17,5.
+- Contenido de 807 palabras, sin enlaces internos y con datos que no aparecen en las fichas de producto.
+
+Corrección de errores
+- Eliminadas las afirmaciones no verificadas: soportes preinstalados con montaje "clic" en 10 minutos, tejido reforzado en la resorte plus, placa roja o azul, tejidos antipolvo y que no pierden color.
+- Eliminada la recomendación de cortinas solares Roto, que no se venden en la tienda.
+- Sustituido el schema FAQPage antiguo, que tenía respuestas distintas a las visibles.
+
+Redacción del contenido
+- Nueva descripción corta con la palabra clave principal, los 3 modelos con su precio de partida, las series compatibles y el envío gratis.
+- Nueva descripción larga de unas 1.360 palabras, con todos los datos comprobados en las fichas de producto.
+- Comentarios en el código junto a los precios para revisarlos si cambian.
+
+Secciones
+- Modelos de cortinas para ventanas Roto y precios (tabla comparativa de resorte, resorte plus y oscurecimiento total).
+- Qué cortina Roto elegir según la estancia.
+- Precios de las 16 medidas por modelo (tabla).
+- Cómo saber la medida con la placa de identificación de la ventana.
+- Cortinas para buhardillas y techos inclinados.
+- Luz, calor y oscurecimiento: cortina interior y protección exterior.
+- Barra de apertura para ventanas altas.
+- Envío y garantía.
+- Caja de contacto y 7 preguntas frecuentes.
+
+SEO on page
+- Meta título: "Cortinas para Ventanas Roto y Buhardillas | Aluminios Olmedo" (60 caracteres).
+- Meta descripción de 155 caracteres, sin precios, con las palabras clave principal y secundaria.
+- Meta keywords vacías.
+- H2 y H3 con las palabras clave principal y secundarias.
+- 4 enlaces internos con atributo title: Ventanas de tejado Roto, Persianas ventanas Roto, Toldos para ventanas de tejado Roto y Accesorios Roto.
+- URL amigable sin cambios.
+
+GEO / IA
+- Respuestas directas y concretas sobre modelos, diferencias, medidas, series compatibles, marcas, plazos y envío.
+- Tablas de datos (modelos y precios por medida) fáciles de extraer y citar.
+- Equivalencia entre el código de la placa y la medida en cm (por ejemplo, 7/9 = 74 × 98 cm).
+
+Datos estructurados
+- Nuevo schema en @graph: CollectionPage (marca Roto e ItemList con los 3 productos) + FAQPage con 7 preguntas cuyo texto coincide exactamente con el visible.
+- Comprobado en la página publicada: el schema es idéntico al entregado y solo hay 1 FAQPage.
+
+Pendiente
+- Cambiar el nombre de la categoría (H1 y miga de pan) de "Cortinas ventanas de tejado Roto" a "Cortinas para ventanas Roto".
+- Fichas de resorte y resorte plus: indican "series 33/53/84, consulte existencias", pero esas series no están en el selector.
+- Diversificar los anclajes de los enlaces desde Ventanas de tejado Roto, Persianas ventanas Roto y Accesorios Roto.
+- Artículo de blog "cómo elegir cortinas para buhardillas", con enlace a esta categoría.
+- Medir resultados en Search Console el 30/01 y el 28/02/2027.
