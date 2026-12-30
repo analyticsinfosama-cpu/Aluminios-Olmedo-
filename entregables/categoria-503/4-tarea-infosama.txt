@@ -37,7 +37,7 @@ Secciones
 
 SEO on page
 - Meta título: Ventanas de Tejado y Techo: Precios | Aluminios Olmedo (54 caracteres).
-- Meta descripción: Ventanas de tejado VELUX, Roto y Dakea: giratorias, proyectantes, eléctricas y luceras desde 195,37 €. 10 años de garantía y envío gratis a la península. (153 caracteres).
+- Meta descripción: Ventanas de tejado VELUX, Roto y Dakea: giratorias, proyectantes, eléctricas y luceras de madera o PVC. 10 años de garantía y envío gratis. (139 caracteres; sin precios para que no se quede desactualizada).
 - H1 (nombre de la categoría): Ventanas de tejado. También actualizado en el breadcrumb. URL amigable sin cambios.
 - Palabra clave exacta en título, meta, H1, H2, descripción corta y larga.
 - 4 enlaces internos contextuales con title: Ventanas VELUX de tejado, Ventanas de tejado Roto, Ventanas de tejado Dakea y Luceras Roto. Todos responden 200.

@@ -40,7 +40,7 @@ Secciones
 
 SEO on page
 - Meta título: Ventanas de Tejado Roto: Precios | Aluminios Olmedo (51 caracteres).
-- Meta descripción: Ventanas de tejado Roto pivotantes, proyectantes, eléctricas y luceras desde 195,37 €. Ventanas Roto de madera o PVC, 10 años de garantía y envío gratis. (153 caracteres).
+- Meta descripción: Ventanas de tejado Roto pivotantes, proyectantes, eléctricas y luceras. Ventanas Roto de madera o PVC, 10 años de garantía y envío gratis. (138 caracteres; sin precios para que no se quede desactualizada).
 - H1 (nombre de la categoría): Ventanas de tejado Roto. También actualizado en el breadcrumb. URL amigable sin cambios.
 - Palabra clave exacta en título, meta, H1, H2, descripción corta y larga.
 - 4 enlaces internos contextuales con title: Ventanas de tejado Roto pivotantes, Ventanas de tejado Roto proyectantes, Persianas ventanas Roto y Accesorios Roto. Todos responden 200.

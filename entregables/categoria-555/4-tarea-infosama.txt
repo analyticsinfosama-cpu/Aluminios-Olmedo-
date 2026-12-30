@@ -1,0 +1,63 @@
+*Optimización SEO y GEO en página de categoría "Accesorios y recambios ventanas Roto":
+
+Estudio de palabras clave
+- Fuentes: Search Console (30/11-30/12), Estrategia SEO 2026, DinoRANK (keyword research, Search Console y auditoría IA).
+- Palabra clave principal: "recambios ventanas Roto" / "ventanas roto recambios" (210/mes, dificultad 13), pos. 3,5-4,1.
+- Secundarias: "repuestos ventanas Roto", "accesorios roto" (10/mes, pos. 11) y "motor ventana techo" / "motor de ventana eléctrica" (20-30/mes; la ficha del motor profesional ya sale en pos. 6).
+- "herraje roto" y "comprar herraje roto online" (pos. 37,7 y 6,5): no se venden herrajes; se trata con un párrafo que invita a consultar con foto de la placa, sin prometer stock.
+- "ventanas roto servicio técnico": cubierta con una FAQ para identificar el recambio, sin prometer servicio técnico.
+- Densidad en la descripción larga: "recambios ventanas Roto" 7 veces (2,1%) y "repuestos ventanas Roto" 3 veces.
+
+Situación de partida
+- Search Console (30/11-30/12): 29 clics, 419 impresiones, CTR 6,92%, posición media 7,2. Es la categoría con mejor CTR del sitio.
+- Pérdida de posiciones: de pos. 4,3 y 60 clics en sep-oct a 7,2; entre el 23 y el 27/12 llegó a pos. 15-24.
+- Móvil pos. 4,6 frente a ordenador 14,2. El 82% de las impresiones viene de fragmentos de producto.
+- DinoRANK IA (quick win: impacto 78, esfuerzo 45): 685 palabras, PageRank 1,13 y 1.072 enlaces internos, todos con el anclaje "Accesorios ROTO". Se descartan sus ejemplos de herrajes, juntas y "series R1, R4 y R6", que no se venden o no existen (las series reales son R4, R7, 43, 73 y 84).
+- H1 genérico ("Accesorios ROTO").
+
+Corrección de errores
+- Se eliminan datos que no correspondían a los productos de la categoría: tabla de persianas, toldos y cortinas, "reduce hasta un 80% la temperatura interior", juntas de estanqueidad, manillas de repuesto, "garantía directa del fabricante" y "compatibilidad 100% garantizada".
+- Envío: "Península y Baleares" se corrige a "España peninsular y Mallorca", como indican las fichas.
+- Meta keywords vaciadas.
+- Se sustituye la FAQ antigua (FAQPage) por el nuevo bloque de datos estructurados. Un solo FAQPage en la página.
+
+Redacción del contenido
+- Descripción corta nueva con la palabra clave principal y "repuestos ventanas Roto", los 3 tipos de accesorio, plazo, portes y llamada a la acción.
+- Descripción larga nueva de unas 1.000 palabras con datos verificados en las 6 fichas: qué incluye cada motor, compatibilidad por serie, medidas de la barra, versiones del seguro, plazo de entrega y garantía.
+- Precios comprobados en la tienda: barra de apertura 69,69 €, seguro para niños 73,47 € (madera y PVC, igual en todas las series), motor profesional 230 V 190,73 €, motor con interruptor 234,60 € y motor con mando a distancia 544,97 €.
+- Entrega en 5 días laborables en todos los accesorios; portes gratis a la España peninsular y Mallorca.
+
+Secciones
+- H2: Recambios ventanas Roto: motores, barra de apertura y seguros.
+- H3: Recambios ventanas Roto disponibles y precios (tabla de 6 productos con uso, compatibilidad y precio).
+- H3: Motores eléctricos para ventanas Roto: cuál elegir.
+- H3: Barra de apertura para ventanas altas.
+- H3: Seguro para niños: versión de madera o PVC.
+- H3: Cómo elegir repuestos ventanas Roto compatibles.
+- H3: Persianas, cortinas y ventanas Roto + caja de contacto.
+- H3: Preguntas frecuentes sobre accesorios y recambios Roto (6 preguntas).
+
+SEO on page
+- Meta título: Accesorios y Recambios Ventanas Roto | Aluminios Olmedo (55 caracteres).
+- Meta descripción (sin precios, para que no se quede desactualizada): Recambios ventanas Roto: motores eléctricos de 230 V, barra de apertura y seguro para niños con llave. Entrega en 5 días laborables y portes gratis. (148 caracteres).
+- H1 (nombre de la categoría): Accesorios y recambios ventanas Roto. También actualizado en el breadcrumb. URL amigable sin cambios.
+- Palabra clave principal en título, meta, H1, H2, descripción corta y larga.
+- 3 enlaces internos contextuales con title: Persianas ventanas Roto, Cortinas para ventanas Roto y Ventanas de tejado Roto. Todos responden 200.
+- Tabla comprobada en móvil (370 px a 390 px de ancho).
+
+GEO / IA
+- Respuestas directas y autocontenidas: qué recambios hay, si se puede motorizar una ventana manual, diferencia entre motores, compatibilidad del seguro, cómo identificar el recambio y plazo de entrega.
+- Tabla con accesorio, uso, compatibilidad y precio para que los buscadores con IA puedan citar datos concretos.
+- Datos verificables: series R4, R7, 43, 73 y 84, barra de 1,17 a 1,90 m, 230 V, 5 días laborables y 2 años de garantía en los seguros.
+
+Datos estructurados
+- Bloque @graph con CollectionPage (about: marca Roto, con ItemList de los 6 productos) + FAQPage con 6 preguntas.
+- Texto de las FAQ idéntico al visible. Comprobado en la página publicada.
+
+Pendiente
+- Meta descripción: la publicada aún lleva el precio ("desde 190,73 €"); cambiarla por la versión sin precio.
+- Plantilla de categoría (Creative Elements, widget de título 2a3160e): en móvil el H1 sale a 60 px en mayúsculas y "ACCESORIOS" no cabe (399 px en un hueco de 330), lo que provoca scroll horizontal. Ya pasaba con el nombre anterior. Bajar el tamaño del título en móvil a unos 36-40 px.
+- Diversificar anclajes: enlazar desde Persianas ventanas Roto y Cortinas para ventanas Roto con "recambios para ventanas Roto".
+- Fichas de los motores profesional y con mando a distancia: indicar las series compatibles, como ya hace la del motor con interruptor.
+- Blog: post "Ventanas roto recambios: cómo identificar el modelo", previsto en la estrategia.
+- Medir en Search Console el 30/01/2027 y el 28/02/2027.
