@@ -1,0 +1,61 @@
+*Optimización SEO y GEO en página de categoría "Ventanas VELUX proyectantes":
+
+Estudio de palabras clave
+- Fuentes: Search Console (30/11-30/12), Estrategia SEO 2026, DinoRANK (keyword research y auditoría IA).
+- Palabra clave principal: "ventanas proyectantes VELUX" / "ventanas proyectantes" (320/mes, dificultad 11), pos. 9,5 (18 en la estrategia).
+- Secundarias: "ventana VELUX proyectante" (20/mes, pos. 2,4), "velux proyectante" (260/mes, pos. 5,7) y "ventana proyectante" (320/mes, pos. 9,5).
+- Apoyo: "ventanas de techo proyectante" (pos. 6,9-13,3), "medidas ventanas velux" (310-390/mes, pos. 10,5) y "ventana proyectante baño" (pos. 3-7).
+
+Situación de partida
+- Search Console (30/11-30/12): 8 clics, 348 impresiones, CTR 2,3%, posición media 8,55. El 85% de las impresiones viene de fragmentos de producto.
+- Móvil pos. 8,85 frente a ordenador 10,49.
+- DinoRANK IA (quick win: impacto 72, esfuerzo 35): 1.099 palabras, PageRank 1,13 y 1.088 enlaces internos, el 99% con el anclaje "Ventanas VELUX proyectantes". Recomienda respuesta directa, comparativa con la giratoria, medidas y mejorar el snippet.
+- Se descartan datos erróneos de DinoRANK: modelos GGL (son giratorias), "desde 299 €" (el más barato cuesta 658,05 €) e "ideal para baja pendiente" (las fichas indican 15º a 55º).
+- El contenido no tenía precios, medidas, plazos de entrega ni el cerco de estanqueidad obligatorio, ni presentaba la 2en1, la 3en1 y la eléctrica. Sin enlaces internos.
+
+Corrección de errores
+- Se eliminan datos no verificables o contradictorios con las fichas: "diseñada específicamente para tejados de baja pendiente", "aislamiento térmico y acústico insuperable", poliuretano "sin juntas" (las fichas GPU indican doble junta de hermeticidad), "núcleo de madera maciza de una sola pieza", "desenganchar los muelles" y "pasador de seguridad".
+- Meta keywords vaciadas.
+- Se sustituye la FAQ antigua (FAQPage) por el nuevo bloque de datos estructurados. Un solo FAQPage en la página.
+
+Redacción del contenido
+- Descripción corta nueva con la palabra clave principal y "ventana VELUX proyectante": apertura, acabados, vidrios, precio desde, pendiente, garantía y envío.
+- Descripción larga nueva de unas 1.360 palabras con datos verificados en las 10 fichas.
+- Precios comprobados en la tienda en la medida más pequeña: GPL 2070 y GPL 3070 658,05 €, GPL 2068 760,27 €, GPU 0070 780,50 €, GPU 0068 913,60 €, GPL 2067 960,45 €, 2en1 1.098,87 €, GPU 0067 1.173,41 €, eléctrica GPU 007021 1.456,65 € y 3en1 1.714,33 €.
+- Plazos según ficha: 6 días laborables (GPL 2070, GPL 3070 y GPU 0070; 12 en CK06 y FK08), unos 12 días (vidrio 68 y eléctrica), 18 días (Power Efficiency) y 12-20 días (2en1 y 3en1). 10 años de garantía y envío gratis a la España peninsular.
+
+Secciones
+- H2: Ventanas proyectantes VELUX: apertura a 45º y vistas sin obstáculos.
+- H3: Modelos y precios de ventanas proyectantes VELUX (tabla de 10 modelos con acabado, vidrio y precio).
+- H3: Medidas de las ventanas VELUX proyectantes (tabla de códigos CK04 a UK08 y medidas de 2en1 y 3en1).
+- H3: Acabados: madera natural, blanca o poliuretano.
+- H3: Tipos de vidrio: 70, 68 y 67.
+- H3: Ventana proyectante o giratoria: cuál elegir.
+- H3: VELUX 2en1, 3en1 y ventana proyectante eléctrica.
+- H3: Instalación, plazo de entrega y garantía + caja de contacto.
+- H3: Preguntas frecuentes sobre ventanas proyectantes VELUX (7 preguntas).
+
+SEO on page
+- Meta título: Ventanas Proyectantes VELUX: Precios y Medidas | Aluminios Olmedo (65 caracteres).
+- Meta descripción (sin precios, para que no se quede desactualizada): Ventanas proyectantes VELUX con apertura a 45º, manuales o eléctricas, en madera, blanco o poliuretano. Para tejados de 15º a 55º y 10 años de garantía. (152 caracteres).
+- Palabra clave principal en título, meta, H2, descripción corta y larga. URL amigable sin cambios.
+- 4 enlaces internos contextuales con title: Ventanas VELUX giratorias, Cercos de estanqueidad VELUX, Persianas VELUX y Ventanas de tejado VELUX. Todos responden 200.
+- Tablas comprobadas en móvil (390 px de ancho).
+
+GEO / IA
+- Respuestas directas y autocontenidas: qué es una ventana VELUX proyectante, precio, diferencia con la giratoria, cuál elegir para un baño, pendiente, cerco de estanqueidad y plazo de entrega.
+- Tablas de modelos, precios y medidas para que los buscadores con IA puedan citar datos concretos.
+- Datos verificables: apertura a 45º, giro de 180º, pendiente de 15º a 55º, composición de los vidrios 70, 68 y 67, códigos de medida y 10 años de garantía.
+
+Datos estructurados
+- Bloque @graph con CollectionPage (about: marca VELUX, con ItemList de los 10 productos) + FAQPage con 7 preguntas.
+- Texto de las FAQ idéntico al visible. Comprobado en la página publicada.
+
+Pendiente
+- Nombre de la categoría (H1 y breadcrumb): sigue como "Ventanas VELUX proyectantes"; cambiar a "Ventanas proyectantes VELUX" para incluir la palabra clave exacta. URL sin cambios.
+- Plantilla de categoría (Creative Elements, widget de título 2a3160e): en móvil el H1 sale a 60 px en mayúsculas y "PROYECTANTES" ocupa 479 px en un hueco de 330, con scroll horizontal (página de 509 px en pantalla de 390). Bajar el tamaño del título en móvil a unos 36-40 px.
+- Fichas: la 3en1 cita como excepción de plazo medidas que no vende (FFK06, MMK06, MMK08) y la eléctrica cita UK04 y UK08, que no se ofrecen. Corregir.
+- Fichas 2en1 y 3en1: su categoría por defecto es Ventanas de tejado VELUX; valorar ponerles Ventanas VELUX proyectantes.
+- Diversificar anclajes: enlazar desde Ventanas de tejado VELUX con "ventanas de tejado proyectantes VELUX" y desde Ventanas VELUX giratorias con "VELUX proyectante".
+- Blog: post "Medidas ventanas VELUX" previsto en la estrategia; enlazar desde esta categoría cuando se publique.
+- Medir en Search Console el 30/01/2027 y el 28/02/2027.
